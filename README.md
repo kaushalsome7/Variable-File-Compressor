@@ -2,7 +2,7 @@
 
 A modern, privacy-first, **100% client-side** variable file compressor built with **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**. Compress **PDF**, **DOCX**, **PNG**, **JPG/JPEG**, and **WebP** files directly inside your browser using a precision slider — zero server uploads, zero storage, zero tracking.
 
-Styled to match my [Personal About Page](https://kaushalsome7.github.io/Personal-About-Page/) with a warm **creamy light mode**, **obsidian-espresso dark mode** toggle, **orange/amber** accent theme, and subtle ambient animations.
+Styled to match my [Personal About Page](https://kaushalsome7.github.io/Personal-About-Page/) and companion [File Format Converter](https://kaushalsome7.github.io/File-Format-Converter/) with a warm **creamy light mode**, **obsidian-espresso dark mode** toggle, **orange/amber** accent theme, and subtle ambient animations.
 
 ---
 
@@ -25,6 +25,12 @@ Styled to match my [Personal About Page](https://kaushalsome7.github.io/Personal
 | **PNG** | Bit-depth color quantization (preserving alpha) **or** optional **Convert PNG → JPEG** toggle | Toggle JPEG conversion for maximum reduction |
 | **PDF** | Rendered per page with `pdf.js`, JPEG-compressed, and rebuilt via `jsPDF` | Best for scanned/image-heavy PDFs; text becomes rasterized |
 | **DOCX** | Unzipped via `JSZip` to compress embedded `word/media/*` images and re-pack XML with DEFLATE | Keeps all text, tables, and formatting editable |
+
+---
+
+## Companion Tool
+
+Need to convert files between PNG, JPG/JPEG, WebP, PDF, and TXT/MD before or after compressing? Check out my client-side **[File Format Converter](https://kaushalsome7.github.io/File-Format-Converter/)** — zero uploads, instant browser conversion.
 
 ---
 
@@ -75,6 +81,7 @@ No build tools or package installs required:
 **Kaushal Some** · Siliguri, Paschim Banga, India
 
 - **About Page:** [kaushalsome7.github.io/Personal-About-Page](https://kaushalsome7.github.io/Personal-About-Page/)
+- **File Format Converter:** [kaushalsome7.github.io/File-Format-Converter](https://kaushalsome7.github.io/File-Format-Converter/)
 - **GitHub:** [github.com/kaushalsome7](https://github.com/kaushalsome7)
 - **LinkedIn:** [linkedin.com/in/kaushalsome](https://www.linkedin.com/in/kaushalsome)
 
